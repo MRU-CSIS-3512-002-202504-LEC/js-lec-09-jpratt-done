@@ -1,0 +1,54 @@
+body {
+  font-family: "Comic Sans MS", "Chalkboard SE", "Marker Felt", sans-serif;
+  background-color: #f0e68c;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 80%;
+  max-width: 500px;
+}
+
+h1 {
+  color: #ff6347;
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+}
+
+fieldset {
+  border: 2px solid #4682b4;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+legend {
+  font-weight: bold;
+  color: #4682b4;
+  padding: 0 0.5rem;
+}
+
+fieldset div {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+#theatres {
+  text-align: left;
+}
+
+#theatres ul {
+  list-style-type: none;
+  padding-left: 0;
+}
